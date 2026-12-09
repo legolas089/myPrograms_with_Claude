@@ -314,3 +314,7 @@ python generate_program.py --step all  # 또는 --step 1|2|3|4|6 개별 실행
 |------|------|
 | `.bat` 더블클릭 | 터미널 창 없이 브라우저에서 바로 실행 (Python 필요) |
 | `dist/*.exe` 더블클릭 | 독립 실행 파일 (Python 불필요, 단 Quarter-Car 제어기·LaTeX OCR 기능은 PATH 의 Python 을 찾아 쓴다) — 저장소에 들어 있는 것: STEP Viewer, PDF Editor, Quarter-Car, Half-Car, Roll Center, 2D Robot Arm, LaTeX Renderer |
+
+## 라이선스
+
+[MIT License](LICENSE). 사용하는 외부 라이브러리(Python 패키지, CDN 으로 불러오는 JS 라이브러리)와 `dist/*.exe` 안에 함께 묶인 라이브러리는 각자의 라이선스를 따른다.
